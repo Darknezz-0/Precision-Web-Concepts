@@ -2034,6 +2034,40 @@ try{
   html:not(.look-onyx) .cookie-banner p a{color:var(--blue)}
   html:not(.look-onyx) .cookie-banner .btn-ghost{background:transparent; color:var(--ink); border-color:rgba(192,132,252,.60); box-shadow:none}
   html:not(.look-onyx) .cookie-banner .btn-ghost:hover{color:#fff; border-color:#fff}
+
+  /* ================================================================
+     FINAL — FULL-WIDTH HEADER BANNER
+     Placed last so these rules win over every earlier masthead
+     sizing rule above.
+
+     The Precision logo image ITSELF now fills the entire top of
+     the page, edge to edge on desktop and on phone. There is no
+     centred square, no blurred filler image behind it, and no
+     dark / black space at the sides. The logo artwork is
+     unchanged — it is simply shown at full width, uncropped,
+     with its natural height. The tagline, the phone pill and the
+     Switch Look bar stay below the banner, exactly where they
+     were. All text sizes are as they were — untouched.
+     ================================================================ */
+  .masthead-banner{
+    position:relative; width:100%; max-width:none;
+    margin:0; padding:0; overflow:hidden; line-height:0;
+    background:#000; border-bottom:1px solid var(--line); isolation:isolate;
+  }
+  .masthead-banner::before,
+  .masthead-banner::after{content:none !important; display:none !important}
+  .masthead-logo,
+  html.look-onyx .masthead-logo,
+  html:not(.look-onyx) .masthead-logo{
+    position:relative; z-index:1;
+    display:block; width:100%; max-width:none; height:auto;
+    margin:0; padding:0;
+    border:0; border-radius:0; background:transparent; box-shadow:none;
+  }
+  .masthead-logo img{
+    display:block; width:100%; max-width:none; height:auto; margin:0;
+  }
+
 </style>
 </head>
 <body>
@@ -2151,6 +2185,7 @@ try{
           <span class="mini-tile"><b>◈</b> BOOKING</span>
           <span class="mini-tile"><b>◈</b> BEFORE / AFTER</span>
           <span class="mini-tile"><b>◈</b> INSTANT QUOTES</span>
+          <span class="mini-tile"><b>◈</b> AND MORE</span>
         </div>
       </div>
     </div>
