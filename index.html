@@ -2092,6 +2092,87 @@ try{
     display:block; width:100%; max-width:none; height:auto; margin:0;
   }
 
+  /* ================================================================
+     MOBILE OVERFLOW FIX — nothing runs off the right edge on phones
+     Placed last so these rules win over everything above.
+
+     Root causes fixed here:
+     1. The email address support@precisionwebconcepts.com is one
+        long unbreakable word. With no break rule it forced its
+        container wider than the phone screen, which cut off the
+        "More services are available" heading, the email itself,
+        and the brief box text. Email links — and the brief output,
+        which is plain text containing that address — now break
+        anywhere they need to so they always stay on screen.
+     2. Grid and flex children default to min-width:auto, so a
+        panel holding a long word could not shrink to its track
+        and pushed past the screen edge (the brief panel did this).
+        Those children may now shrink to fit their container.
+     3. No page-level guard existed, so any slightly-too-wide
+        decoration widened the whole page. The page itself can no
+        longer scroll sideways.
+     Wording, prices, and layout on larger screens are untouched.
+     ================================================================ */
+  html, body{overflow-x:hidden; overflow-x:clip; max-width:100%}
+
+  /* long words wrap inside their container instead of pushing out */
+  h1, h2, h3, p, li, blockquote, figcaption,
+  .sec-head, .card, .who, .step, .tile, .panel, .focus, .addons,
+  .price-card, .review-card, .legal p, .legal li{overflow-wrap:break-word}
+
+  /* email addresses (and any link carrying one) break anywhere */
+  a[href^="mailto:"],
+  p a, li a, .focus a, .tile-note a, .contact-note a,
+  .foot a, .legal a, .demo-result a, .msg a{
+    overflow-wrap:anywhere; word-break:break-word;
+  }
+
+  /* the brief output is plain text with the email inside it */
+  .brief-out{max-width:100%; overflow-wrap:anywhere; word-break:break-word}
+
+  /* chat bubbles and demo results carry the email as text too */
+  .msg, .demo-result, .showcase-note, .tile-note{overflow-wrap:anywhere}
+
+  /* grid / flex children can shrink to their container */
+  .brief-grid > *, .cards > *, .pricing-grid > *, .who-grid > *,
+  .steps > *, .tile-grid > *, .inc-grid > *, .addon-grid > *,
+  .reviews-list > *, .reviews-more > *, .faq-list > *,
+  .focus > *, .tile-head > *, .inc > *, .hero-in > *,
+  .check-option > *, .picker-row > *, .quote-addon > *,
+  .ba-bike-top > *, .ba-bike-foot > *{min-width:0}
+
+  /* every panel / card stays inside the screen width */
+  .panel, .card, .who, .step, .tile, .focus, .addons,
+  .price-card, .review-card, .review-empty, details,
+  .chat-box, .ba-wrap, .dash-stepper{max-width:100%}
+
+  /* form controls never exceed their panel */
+  .field input[type="text"], .field textarea, .field select,
+  .demo-input, .chat-form input{max-width:100%}
+
+  /* buttons wrap their label rather than spilling off screen */
+  .btn{max-width:100%; white-space:normal; text-align:center}
+  .big-number{overflow-wrap:anywhere; max-width:100%}
+
+  /* cookie banner text can shrink below its desktop flex basis */
+  .cookie-banner p{min-width:0}
+
+  @media (max-width:560px){
+    /* tighter side padding on phones returns room to the text,
+       so headings, cards and the brief box fit with margin to spare */
+    .panel{padding:22px 18px}
+    .card, .price-card{padding:22px 18px}
+    .tile{padding:20px 18px}
+    .focus{padding:20px 18px; gap:14px}
+    .addons{padding:20px 18px}
+    .brief-out{padding:16px 14px}
+    details{padding:0 16px}
+    .cookie-panel{padding:22px 18px}
+    /* the stepper labels may wrap instead of forcing a wide row */
+    .dash-stepper .ds{white-space:normal}
+    .dash-stepper{justify-content:center}
+  }
+
 </style>
 </head>
 <body>
