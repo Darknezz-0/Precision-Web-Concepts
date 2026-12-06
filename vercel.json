@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/holiday-giveaway",
+      "destination": "/index.html"
+    }
+  ]
+}

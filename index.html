@@ -2571,6 +2571,8 @@ try{
   .giveaway-teaser h2 span{color:#4ade80}
   html:not(.look-onyx) .giveaway-teaser h2 span{color:#4ade80}
   .giveaway-teaser p.teaser-copy{color:var(--muted); font-size:17.5px; margin:14px auto 0; max-width:38em}
+  .giveaway-teaser p.teaser-extras{color:var(--muted); font-size:15.5px; margin:16px auto 0; max-width:38em; border:1px dashed rgba(229,72,77,.45); border-radius:12px; background:rgba(229,72,77,.06); padding:14px 17px; text-align:left}
+  .giveaway-teaser p.teaser-extras strong{color:var(--ink); font-family:"Sora",sans-serif; font-size:13.5px; letter-spacing:.04em; text-transform:uppercase; display:block; margin-bottom:4px}
   .giveaway-teaser .teaser-dates{font-family:"Sora",sans-serif; font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#e7c766; margin-top:16px}
   .giveaway-teaser .btn{margin-top:22px; font-size:16.5px; padding:15px 30px}
   .giveaway-page[hidden]{display:none}
@@ -2579,6 +2581,8 @@ try{
   .giveaway-page-bar{display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; padding-top:20px}
   .giveaway-back{display:inline-flex; align-items:center; gap:8px; color:var(--blue); font-weight:700; font-size:15.5px; text-decoration:none}
   .giveaway-back:hover{text-decoration:underline}
+  .giveaway-url{font-family:"Sora",sans-serif; font-size:12.5px; font-weight:700; letter-spacing:.08em; color:var(--muted-2); border:1px solid var(--line); border-radius:999px; padding:6px 13px; background:rgba(216,220,228,.05); white-space:nowrap}
+  @media (max-width:640px){ .giveaway-url{order:3; flex-basis:100%; text-align:center} }
   .giveaway-page .giveaway{border-block:0}
   .giveaway-page-bottom{padding:6px 0 44px; text-align:center}
 
@@ -2596,7 +2600,7 @@ try{
   <p class="masthead-tagline">Your Vision, Our Precision.</p>
   <div class="wrap nav-in">
     <nav class="nav-links" aria-label="Site">
-      <a href="#giveaway-page" class="nav-giveaway" data-giveaway-open>Holiday Giveaway</a>
+      <a href="/holiday-giveaway" class="nav-giveaway" data-giveaway-open>Holiday Giveaway</a>
       <a href="#showcase">Showcase</a>
       <a href="#reviews">Reviews</a>
       <a href="#services">Services</a>
@@ -2704,7 +2708,7 @@ try{
         <div class="hero-ctas">
           <a class="btn btn-call" data-snow-cap href="mailto:support@precisionwebconcepts.com"><span class="btn-lights" aria-hidden="true"></span>Email us to get started</a>
           <a class="btn btn-ghost" data-snow-cap href="#brief"><span class="btn-lights" aria-hidden="true"></span>Plan your website</a>
-          <a class="btn btn-giveaway-hero" data-snow-cap href="#giveaway-page" data-giveaway-open><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>Holiday Giveaway</a>
+          <a class="btn btn-giveaway-hero" data-snow-cap href="/holiday-giveaway" data-giveaway-open><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>Holiday Giveaway</a>
         </div>
         <div class="hero-points">
           <span><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> New websites, done right</span>
@@ -2746,8 +2750,9 @@ try{
       <p class="kicker">Holiday Giveaway</p>
       <h2 id="giveawayTeaserTitle">One local business wins a <span>free one-page website</span> this holiday season</h2>
       <p class="teaser-copy">Precision is giving one deserving local small business a professionally designed, custom one-page website — completely free. Enter your own business, or nominate a local business you believe deserves one. It&rsquo;s judged, not random, and sharing a story is optional.</p>
+      <p class="teaser-extras"><strong>Not included — but available</strong>Domain registration, paid hosting, extra pages, e-commerce, booking systems, premium third-party services, and ongoing maintenance aren&rsquo;t included in the free prize — but the winner can still add any of them. They just cost extra. Ask Precision for a quote for any extras, with no obligation to buy. The free prize itself stays completely free; extras are paid add-ons only if the winner wants them.</p>
       <p class="teaser-dates">Entries open Dec 8 · Close Dec 18 · Winner announced Dec 22, 2026</p>
-      <a class="btn btn-giveaway-hero" data-snow-cap href="#giveaway-page" data-giveaway-open><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>Holiday Giveaway — Details &amp; Enter</a>
+      <a class="btn btn-giveaway-hero" data-snow-cap href="/holiday-giveaway" data-giveaway-open><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>Holiday Giveaway — Details &amp; Enter</a>
     </div>
   </section>
 
@@ -4174,7 +4179,7 @@ try{
         <p>The selected business must work with Precision to provide the information and materials needed to build the website.</p>
 
         <h3 id="g7">7. What Is Not Included</h3>
-        <p>The prize does not include domain registration, paid hosting, premium third-party services, additional pages, e-commerce, booking systems, or ongoing maintenance. Nothing on this page promises those services as part of the giveaway.</p>
+        <p>The prize does not include domain registration, paid hosting, premium third-party services, additional pages, e-commerce, booking systems, or ongoing maintenance. Nothing on this page promises those services as part of the giveaway. Anything not included can still be added as a paid extra: the winner may ask Precision for a quote for any of those extras, with no obligation to buy them. The free prize itself remains free; extras are paid add-ons only if the winner chooses them.</p>
 
         <h3 id="g8">8. Nominations &amp; Acceptance</h3>
         <p>Nominated businesses are not contacted up front. If a nominated business is selected, Precision will contact that business's owner privately first to confirm they are interested and willing to accept the website. The winner will only be announced publicly after the selected business has accepted.</p>
@@ -4193,10 +4198,14 @@ try{
 
 </main>
 
-<!-- HOLIDAY GIVEAWAY — dedicated page (shown on its own, homepage hidden) -->
+<!-- HOLIDAY GIVEAWAY — its own page at /holiday-giveaway
+     (real path URL: precisionwebconcepts.com/holiday-giveaway — not a hash link.
+     Shown on its own with the homepage hidden; back links return to the
+     homepage at precisionwebconcepts.com.) -->
 <div class="giveaway-page" id="giveawayPage" hidden>
   <div class="wrap giveaway-page-bar">
-    <a class="giveaway-back" href="#top" data-giveaway-close>&larr; Back to the Precision homepage</a>
+    <a class="giveaway-back" href="https://precisionwebconcepts.com/" data-giveaway-close>&larr; Back to the Precision homepage</a>
+    <span class="giveaway-url" aria-label="This page's address">precisionwebconcepts.com/holiday-giveaway</span>
     <a class="giveaway-back" href="#giveaway-rules" data-legal-link="giveaway-rules">Official Giveaway Rules</a>
   </div>
   <section class="giveaway" id="giveaway" aria-labelledby="giveawayTitle">
@@ -4254,7 +4263,7 @@ try{
             <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Two rounds of reasonable revisions</span></li>
           </ul>
           <p style="margin-top:14px">The goal is to give the winning business a professional online presence that customers can visit, learn about, and use to get in touch. The website will be built in January 2027.</p>
-          <div class="gw-excluded"><strong>Not included in the giveaway</strong>Domain registration, paid hosting, premium third-party services, additional pages, e-commerce, booking systems, and ongoing maintenance are not included.</div>
+          <div class="gw-excluded"><strong>Not included in the giveaway</strong>Domain registration, paid hosting, premium third-party services, additional pages, e-commerce, booking systems, and ongoing maintenance are not included. That doesn&rsquo;t mean you can&rsquo;t have them — anything not included can still be added, it just costs extra. The winner can ask Precision for a quote for any of those extras, with no obligation to buy them. The free prize itself stays completely free; extras are paid add-ons only if the winner wants them.</div>
         </article>
 
         <article class="gw-card" data-snow-cap>
@@ -4309,7 +4318,7 @@ try{
   </section>
 
   <div class="wrap giveaway-page-bottom">
-    <a class="giveaway-back" href="#top" data-giveaway-close>&larr; Back to the Precision homepage</a>
+    <a class="giveaway-back" href="https://precisionwebconcepts.com/" data-giveaway-close>&larr; Back to the Precision homepage — precisionwebconcepts.com</a>
   </div>
 </div>
 
@@ -5170,6 +5179,15 @@ try{
       var href = a.getAttribute('href') || '';
       if(reduce || !href) return;
       if(href.toLowerCase().indexOf('tel:') === 0) return;
+      /* Giveaway links are handled in place by the giveaway router —
+         never burst-then-navigate them. Doing window.location.assign
+         to /holiday-giveaway here caused a full navigation to that
+         path on whatever host served the preview (e.g. a
+         metaaivm.com preview host that cannot serve the path, which
+         showed DNS_PROBE_FINISHED_NXDOMAIN). Let the giveaway
+         handler own these clicks entirely. */
+      if(a.hasAttribute('data-giveaway-open') || a.hasAttribute('data-giveaway-close')) return;
+      if(href === '/holiday-giveaway' || href === '#giveaway' || href === '#giveaway-page') return;
       e.preventDefault();
       disintegrate(a, function(){
         if(href.charAt(0) === '#'){
@@ -5555,19 +5573,77 @@ try{
 </script>
 
 <script>
-/* Holiday Giveaway dedicated page: the hero button, the nav link and
-   the homepage teaser button all open the giveaway on its own page —
-   the homepage content is hidden, only the giveaway shows, and the
-   back links return to the homepage. Landing on #giveaway-page (or
-   the old #giveaway) opens it directly too. */
+/* Holiday Giveaway — host-aware routing.
+   On the LIVE precisionwebconcepts.com domain (www included),
+   /holiday-giveaway is a real path URL in the address bar: clicking
+   a giveaway link shows the giveaway on its own (homepage hidden)
+   and pushStates the real /holiday-giveaway path, so the URL can be
+   shared, bookmarked and opened directly, and a direct landing on
+   that path opens the giveaway straight away.
+   On ANY other host — Muse preview / sandbox hosts (including
+   *.metaaivm.com), localhost, file previews — the preview host
+   cannot serve /holiday-giveaway, so a path navigation or a
+   pushState to that path breaks (Rob hit DNS_PROBE_FINISHED_
+   NXDOMAIN on the preview host). There, tapping a giveaway link
+   must open the giveaway IN PLACE, in the same page, with no
+   navigation away and no DNS lookup: the link hrefs are rewritten
+   to the #giveaway hash on load, clicks are preventDefaulted, and
+   only the hash is pushStated (same path, same document, no server
+   request). Back links likewise return home in place on non-live
+   hosts instead of navigating to the live homepage URL. */
 (function(){
   var page = document.getElementById('giveawayPage');
   var main = document.querySelector('main');
   if(!page || !main) return;
+  var GIVEAWAY_PATH = '/holiday-giveaway';
+  var GIVEAWAY_HASH = '#giveaway';
+  var HOME_TITLE = document.title;
+  var GIVEAWAY_TITLE = 'Holiday Giveaway — Win a Free Website | Precision Web Concepts';
+  function isLiveHost(){
+    var h = (location.hostname || '').toLowerCase();
+    return h === 'precisionwebconcepts.com' || h === 'www.precisionwebconcepts.com';
+  }
+  function isGiveawayPath(){
+    var p = (location.pathname || '').replace(/\/+$/, '');
+    return p === GIVEAWAY_PATH || p.slice(-GIVEAWAY_PATH.length) === GIVEAWAY_PATH;
+  }
+  function isGiveawayHash(){
+    var h = (location.hash || '').replace('#', '');
+    return h === 'giveaway' || h === 'giveaway-page';
+  }
+  function pushGiveawayUrl(useReplace){
+    try{
+      if(isLiveHost()){
+        if(useReplace && history.replaceState) history.replaceState({ pwcPage: 'giveaway' }, '', GIVEAWAY_PATH);
+        else if(history.pushState) history.pushState({ pwcPage: 'giveaway' }, '', GIVEAWAY_PATH);
+      } else {
+        /* Hash only — stays on the exact URL the preview is already
+           serving, so the browser never asks any host to resolve or
+           serve /holiday-giveaway. */
+        if(useReplace && history.replaceState) history.replaceState({ pwcPage: 'giveaway' }, '', GIVEAWAY_HASH);
+        else if(history.pushState) history.pushState({ pwcPage: 'giveaway' }, '', GIVEAWAY_HASH);
+      }
+      return true;
+    }catch(err){ return false; }
+  }
+  function pushHomeUrl(){
+    try{
+      if(isLiveHost()){
+        if(history.pushState) history.pushState({ pwcPage: 'home' }, '', '/');
+      } else {
+        /* Return to the URL the preview is actually serving
+           (its own pathname + query, hash removed) — no navigation. */
+        var homeUrl = (location.pathname || '/') + (location.search || '');
+        if(history.pushState) history.pushState({ pwcPage: 'home' }, '', homeUrl);
+      }
+      return true;
+    }catch(err){ return false; }
+  }
   function showGiveaway(){
     document.querySelectorAll('.legal').forEach(function(el){ el.hidden = true; });
     main.hidden = true;
     page.hidden = false;
+    document.title = GIVEAWAY_TITLE;
     window.scrollTo(0, 0);
     var h = page.querySelector('h2');
     if(h){ h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
@@ -5575,30 +5651,62 @@ try{
   function hideGiveaway(){
     page.hidden = true;
     main.hidden = false;
+    document.title = HOME_TITLE;
   }
   window.pwcShowGiveaway = showGiveaway;
   window.pwcHideGiveaway = hideGiveaway;
+  /* On non-live hosts, defuse the raw hrefs up front: even a native
+     tap, long-press open, or a click before/without this handler
+     can then only go to the in-page hash, never to a path the
+     preview host cannot serve. On the live host the real
+     /holiday-giveaway hrefs stay untouched. */
+  if(!isLiveHost()){
+    document.querySelectorAll('[data-giveaway-open]').forEach(function(link){
+      link.setAttribute('href', GIVEAWAY_HASH);
+    });
+    document.querySelectorAll('[data-giveaway-close]').forEach(function(link){
+      link.setAttribute('href', '#top');
+    });
+  }
   document.querySelectorAll('[data-giveaway-open]').forEach(function(link){
     link.addEventListener('click', function(e){
       e.preventDefault();
+      e.stopPropagation();
       showGiveaway();
-      if(history.replaceState) history.replaceState(null, '', '#giveaway-page');
+      pushGiveawayUrl(false);
     });
   });
   document.querySelectorAll('[data-giveaway-close]').forEach(function(link){
     link.addEventListener('click', function(e){
       e.preventDefault();
+      e.stopPropagation();
       hideGiveaway();
       window.scrollTo(0, 0);
-      if(history.replaceState) history.replaceState(null, '', '#top');
+      pushHomeUrl();
     });
   });
-  var startHash = (location.hash || '').replace('#', '');
-  if(startHash === 'giveaway-page' || startHash === 'giveaway') showGiveaway();
+  /* Direct landing: the /holiday-giveaway path opens the giveaway
+     (live host). The old hash links still work everywhere; they are
+     upgraded to the real path only on the live host, and kept as
+     the hash everywhere else. */
+  if(isGiveawayPath()){
+    showGiveaway();
+  } else if(isGiveawayHash()){
+    showGiveaway();
+    pushGiveawayUrl(true);
+  }
+  /* Browser back / forward between the homepage and the giveaway */
+  window.addEventListener('popstate', function(){
+    if(isGiveawayPath() || isGiveawayHash()) showGiveaway();
+    else if(!page.hidden) hideGiveaway();
+  });
   window.addEventListener('hashchange', function(){
     var h = (location.hash || '').replace('#', '');
-    if(h === 'giveaway-page' || h === 'giveaway') showGiveaway();
-    else if(!page.hidden && h !== 'giveaway-rules' && h !== 'privacy') hideGiveaway();
+    if(h === 'giveaway-page' || h === 'giveaway'){
+      showGiveaway();
+      pushGiveawayUrl(true);
+    }
+    else if(!page.hidden && !isGiveawayPath() && h !== 'giveaway-rules' && h !== 'privacy') hideGiveaway();
   });
 })();
 </script>
