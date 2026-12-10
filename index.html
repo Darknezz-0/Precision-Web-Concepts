@@ -488,6 +488,11 @@ try{
   /* ---------- Footer Legal section ---------- */
   .foot{flex-direction:column; align-items:stretch; gap:0}
   .foot-top{display:flex; flex-wrap:wrap; gap:14px 30px; align-items:center; justify-content:space-between; width:100%}
+  .foot-founder{display:flex; gap:18px; align-items:center; width:100%; margin-top:26px; padding-top:24px; border-top:1px solid var(--line)}
+  .foot-founder img{width:92px; height:auto; border-radius:12px; border:1px solid var(--line); flex:none}
+  .foot-founder p{margin:0; font-size:15px; line-height:1.55; color:var(--muted)}
+  .foot-founder p strong{color:var(--text)}
+  @media (max-width:640px){.foot-founder{align-items:flex-start}}
   .foot-legal{width:100%; margin-top:24px; padding-top:22px; border-top:1px solid var(--line)}
   .foot-legal h2{
     font-family:"Sora",sans-serif; font-size:12.5px; font-weight:800;
@@ -4325,6 +4330,10 @@ try{
     <div class="foot-top">
       <div class="f-brand">Precision Web Concepts<span>Your Vision / Our Precision</span></div>
       <a href="mailto:support@precisionwebconcepts.com">support@precisionwebconcepts.com</a>
+    </div>
+    <div class="foot-founder">
+      <img src="/rob-founder.jpg" alt="Rob, founder of Precision Web Concepts" width="395" height="770" loading="lazy">
+      <p><strong>Hi, I'm Rob, founder of Precision Web Concepts.</strong> I build affordable, professional websites for small businesses — starting at $500, with legal documents included free.</p>
     </div>
     <div class="foot-legal">
       <h2>Legal</h2>
