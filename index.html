@@ -5751,7 +5751,16 @@ try{
 <!-- ============================================================
   PRECISION WEB CONCEPTS - FALLING SNOW
   WHERE THIS GOES: paste this ENTIRE block right before the
-  closing </body> tag. Nothing else on the page is touched.
+  closing <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/5b9d4f81-4379-4635-b710-da9acced3507/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "5b9d4f81-4379-4635-b710-da9acced3507" })
+    )
+</script>
+</body> tag. Nothing else on the page is touched.
   To remove the snow later: delete this block. That's it.
 ============================================================ -->
 
