@@ -325,6 +325,23 @@ try{
   .addon .addon-price{font-family:"Sora",sans-serif; font-weight:800; color:var(--blue); white-space:nowrap}
   .pricing-close{color:var(--muted); font-size:16.5px; margin-top:22px; max-width:640px}
 
+  /* Care plans */
+  .price-per{font-size:16px; font-weight:700; color:var(--muted-2); letter-spacing:0}
+  .care-plans .price-card.featured{border-color:var(--line-strong)}
+  .care-badge{
+    align-self:flex-start; font-family:"Sora",sans-serif; font-size:11.5px; font-weight:800;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--magenta);
+    border:1px solid var(--line-strong); border-radius:999px; padding:5px 11px; margin-bottom:14px;
+  }
+  .care-terms{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:12px 36px}
+  @media (max-width:760px){ .care-terms{grid-template-columns:1fr} }
+  .care-terms li{display:flex; gap:9px; color:var(--muted); font-size:15.5px}
+  .care-terms li::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--blue); margin-top:9px; flex:none}
+  .care-terms strong{color:var(--ink)}
+  .care-cta{display:flex; flex-wrap:wrap; align-items:center; gap:14px 20px; margin-top:24px}
+  .care-cta p{color:var(--muted); font-size:16px}
+  .care-cta p a{color:var(--blue); font-weight:700}
+
   /* Who */
   .who-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
   @media (max-width:920px){ .who-grid{grid-template-columns:repeat(2,1fr)} }
@@ -2577,6 +2594,7 @@ try{
             <div class="quick-q">
               <button type="button" data-q="cost">How much does it cost?</button>
               <button type="button" data-q="services">What can you build?</button>
+              <button type="button" data-q="care">What care plans do you offer?</button>
               <button type="button" data-q="start">How do I start?</button>
             </div>
             <form class="chat-form" id="chatForm">
@@ -2994,6 +3012,67 @@ try{
         </div>
       </div>
       <p class="pricing-close">Every project is quoted up front before work begins, and half of the quote is required up front to get started.</p>
+    </div>
+  </section>
+
+  <!-- CARE PLANS -->
+  <section class="care-plans" id="care-plans" style="padding-top:10px">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Care plans</p>
+        <h2>After launch, we can keep it current</h2>
+        <p>A website and a Google listing only work for you when the hours, photos, and details are right. Pick how much of that upkeep you want us to handle — every care plan is <strong>month-to-month, cancel anytime</strong>.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card" data-snow-cap>
+          <h3>Basic Care</h3>
+          <div class="price-amount">$29<span class="price-per">/month</span></div>
+          <p class="price-desc">We keep an eye on your website so small problems don't sit there unnoticed.</p>
+          <ul>
+            <li>Site hosting checks</li>
+            <li>Small text and photo swaps</li>
+            <li>Monthly uptime and health check</li>
+          </ul>
+        </div>
+        <div class="price-card featured" data-snow-cap>
+          <span class="care-badge">Website + Google profile</span>
+          <h3>Presence Care</h3>
+          <div class="price-amount">$69<span class="price-per">/month</span></div>
+          <p class="price-desc">Your website and your Google listing looked after, with a plain report each month.</p>
+          <ul>
+            <li>Everything in Basic Care</li>
+            <li>Google Business Profile kept current — hours, photos, services, and your website link, plus one Google post a month</li>
+            <li>Review replies drafted for your approval before anything is posted</li>
+            <li>Up to 30 minutes of site updates a month (unused minutes do not roll over)</li>
+            <li>One monthly report — profile views, calls, direction requests, new reviews, and what changed</li>
+            <li>A health check</li>
+          </ul>
+        </div>
+        <div class="price-card" data-snow-cap>
+          <h3>Complete Care</h3>
+          <div class="price-amount">$99<span class="price-per">/month</span></div>
+          <p class="price-desc">The full Presence Care coverage, with more update time when you need it.</p>
+          <ul>
+            <li>Everything in Presence Care</li>
+            <li>Up to 90 minutes of site updates in total each month</li>
+            <li>Priority turnaround</li>
+          </ul>
+        </div>
+      </div>
+      <div class="addons">
+        <h3>The plain terms, up front</h3>
+        <ul class="care-terms">
+          <li><span><strong>Month-to-month, cancel anytime.</strong> No long contract on any care plan.</span></li>
+          <li><span><strong>No guaranteed rankings, calls, or sales.</strong> We keep your website and profile current and correct — nobody honest can promise you a spot in search results.</span></li>
+          <li><span><strong>Bigger work is quoted separately.</strong> New pages, redesigns, and new features are not part of a care plan; we quote them before any work begins.</span></li>
+          <li><span><strong>Extra time only with your OK first.</strong> Work past your included minutes bills at $50/hour, and only after you approve it.</span></li>
+          <li><span><strong>You keep ownership.</strong> Your Google profile and your website stay yours — Precision Web Concepts is added as a manager, never as the owner.</span></li>
+        </ul>
+      </div>
+      <div class="care-cta">
+        <a class="btn btn-call btn-sm" data-snow-cap href="mailto:support@precisionwebconcepts.com?subject=Care%20plan%20for%20my%20business">Ask about a care plan</a>
+        <p>Or email us at <a href="mailto:support@precisionwebconcepts.com">support@precisionwebconcepts.com</a> and tell us which plan fits.</p>
+      </div>
     </div>
   </section>
 
@@ -4814,6 +4893,7 @@ try{
   }
   function botAnswer(q){
     var s = (q||'').toLowerCase();
+    if(s==='care' || s.indexOf('care plan')>-1 || s.indexOf('presence')>-1 || s.indexOf('maintenance')>-1 || s.indexOf('google profile')>-1 || s.indexOf('google listing')>-1 || s.indexOf('google business')>-1 || s.indexOf('upkeep')>-1 || s.indexOf('per month')>-1 || s.indexOf('monthly')>-1) return 'Three care plans, all month-to-month with no long contract — cancel anytime. Basic Care is $29/month: site hosting checks, small text and photo swaps, and a monthly uptime and health check. Presence Care is $69/month: everything in Basic, plus your Google Business Profile kept current (hours, photos, services, website link, one Google post a month), review replies drafted for your approval before posting, up to 30 minutes of site updates a month (unused minutes do not roll over), one monthly report, and a health check. Complete Care is $99/month: everything in Presence Care, up to 90 minutes in total, and priority turnaround. Plain terms: no guaranteed rankings, calls, or sales; new pages, redesigns, and new features are quoted separately; work past your included minutes is $50/hour only with your OK first; and you keep ownership of your Google profile and website — we are added as manager, never owner. Email support@precisionwebconcepts.com to pick a plan.';
     if(s.indexOf('cost')>-1 || s.indexOf('price')>-1 || s.indexOf('much')>-1 || s==='cost') return 'Custom websites start as low as $500. From there, the price depends on what you want — pages, features, and content — and every project is quoted up front before work begins, with half of the quote required up front to start. For your own quote, fill out the brief form below or email support@precisionwebconcepts.com.';
     if(s.indexOf('service')>-1 || s.indexOf('build')>-1 || s==='services') return 'Precision builds brand-new websites for small businesses and entrepreneurs. Add-ons include branding & logo creation, AI chat support, testimonials sections, and legal documents — plus more on request.';
     if(s.indexOf('start')>-1 || s.indexOf('begin')>-1 || s==='start') return 'Start with the brief builder below — fill it out, submit it, and it opens in your email addressed to support@precisionwebconcepts.com, ready to send. That is all it takes to get started; a phone call is not required, though you can call if you prefer.';
