@@ -342,6 +342,93 @@ try{
   .care-cta p{color:var(--muted); font-size:16px}
   .care-cta p a{color:var(--blue); font-weight:700}
 
+
+  /* Holiday Giveaway (restored Dec 21, 2026 — entries close Dec 27) */
+  .gw-hero-btn{border-color:var(--magenta); color:var(--magenta)}
+  .gw-hero-btn:hover{border-color:var(--magenta); color:var(--magenta); background:rgba(255,200,46,.08)}
+  .giveaway-teaser{padding:56px 0 8px}
+  .gw-teaser-card{
+    border:1px solid var(--line-strong); border-radius:var(--radius); padding:34px;
+    background:linear-gradient(120deg, rgba(201,151,0,.14), rgba(216,220,228,.06));
+  }
+  @media (max-width:560px){ .gw-teaser-card{padding:24px} }
+  .gw-teaser-card h2{font-size:clamp(26px,3.4vw,38px); font-weight:800; max-width:18em}
+  .gw-teaser-card>p{color:var(--muted); margin-top:13px; font-size:17.5px; max-width:44em}
+  .gw-not-included{
+    margin-top:22px; border:1px solid var(--line); border-radius:12px;
+    background:var(--panel); padding:18px 20px;
+  }
+  .gw-not-included h3{font-size:16px; margin-bottom:6px; color:var(--magenta)}
+  .gw-not-included p{color:var(--muted); font-size:15.5px}
+  .gw-dates-line{
+    margin-top:22px; font-family:"Sora",sans-serif; font-weight:700; font-size:16px; color:var(--ink);
+  }
+  .gw-dates-line strong{color:var(--magenta)}
+  .gw-teaser-ctas{display:flex; flex-wrap:wrap; gap:13px; margin-top:20px}
+
+  body.gw-open main > *:not(#holiday-giveaway){display:none !important}
+  .gw-page[hidden]{display:none !important}
+  .gw-page{background:var(--bg-2); border-top:1px solid var(--line)}
+  .gw-topbar{display:flex; flex-wrap:wrap; gap:10px 26px; justify-content:space-between; margin-bottom:30px}
+  .gw-topbar a{color:var(--blue); font-weight:700; text-decoration:none; font-size:15.5px}
+  .gw-topbar a:hover{text-decoration:underline}
+  .gw-page h2{font-size:clamp(30px,4.4vw,46px); font-weight:800; max-width:16em}
+  .gw-sub{font-family:"Sora",sans-serif; font-size:clamp(18px,2.4vw,22px); font-weight:700; color:var(--magenta); margin:14px 0 20px}
+  .gw-page .gw-lede{color:var(--muted); font-size:17.5px; max-width:46em; margin-bottom:14px}
+  .gw-prize-strip{
+    display:inline-block; margin:14px 0 6px; font-family:"Sora",sans-serif; font-weight:800; font-size:16px;
+    border:1px solid var(--line-strong); border-radius:999px; padding:10px 20px; background:rgba(255,200,46,.07);
+  }
+  .gw-countdown{margin:28px 0 8px}
+  .gw-countdown-label{font-family:"Sora",sans-serif; font-weight:700; font-size:14px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted-2); margin-bottom:12px}
+  .gw-countdown-grid{display:flex; flex-wrap:wrap; gap:12px}
+  .gw-count{
+    min-width:92px; text-align:center; border:1px solid var(--line-strong); border-radius:14px;
+    background:var(--panel); padding:16px 12px 12px;
+  }
+  .gw-count b{display:block; font-family:"Sora",sans-serif; font-size:36px; font-weight:800; line-height:1; color:var(--magenta); font-variant-numeric:tabular-nums}
+  .gw-count span{display:block; margin-top:7px; font-size:12.5px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--muted-2)}
+  @media (max-width:560px){ .gw-count{min-width:70px; flex:1} .gw-count b{font-size:28px} }
+  .gw-countdown-done{font-family:"Sora",sans-serif; font-weight:700; font-size:18px; color:var(--magenta)}
+  .gw-date-cards{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:28px 0}
+  @media (max-width:760px){ .gw-date-cards{grid-template-columns:1fr} }
+  .gw-date-card{border:1px solid var(--line); border-radius:var(--radius); background:var(--panel); padding:22px}
+  .gw-date-card h3{font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted-2); margin-bottom:9px}
+  .gw-date-card .gw-date{font-family:"Sora",sans-serif; font-size:21px; font-weight:800; line-height:1.25}
+  .gw-date-card .gw-day{color:var(--magenta); font-weight:700; margin-top:5px}
+  .gw-enter-note{color:var(--muted); font-size:15.5px; margin-top:14px; max-width:44em}
+  .gw-enter-note a{color:var(--blue); font-weight:700}
+  .gw-section{margin-top:44px; max-width:52em}
+  .gw-section h3{font-size:clamp(21px,2.8vw,26px); font-weight:800; margin-bottom:13px}
+  .gw-section p{color:var(--muted); font-size:16.5px; margin-bottom:12px}
+  .gw-section p strong, .gw-section li strong{color:var(--ink)}
+  .gw-list{list-style:none; margin:0 0 14px; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px 36px}
+  @media (max-width:700px){ .gw-list{grid-template-columns:1fr} }
+  .gw-list li{display:flex; gap:9px; color:var(--muted); font-size:16px}
+  .gw-list li::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--magenta); margin-top:10px; flex:none}
+  .gw-steps{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin:18px 0 6px}
+  @media (max-width:700px){ .gw-steps{grid-template-columns:1fr} }
+  .gw-step{border:1px solid var(--line); border-radius:var(--radius); background:var(--panel); padding:22px}
+  .gw-step .num{font-family:"Sora",sans-serif; font-size:30px; font-weight:800; line-height:1; color:transparent; -webkit-text-stroke:1.5px var(--magenta)}
+  .gw-step h4{font-family:"Sora",sans-serif; font-size:17px; margin:12px 0 6px}
+  .gw-step p{color:var(--muted); font-size:15.5px; margin:0}
+  .gw-reminders{list-style:none; margin:0; padding:0; display:grid; gap:10px}
+  .gw-reminders li{display:flex; gap:9px; color:var(--muted); font-size:16px}
+  .gw-reminders li::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--blue); margin-top:10px; flex:none}
+  .gw-ready{
+    margin-top:48px; border:1px solid var(--line-strong); border-radius:var(--radius); padding:32px;
+    background:linear-gradient(120deg, rgba(201,151,0,.14), rgba(216,220,228,.06));
+  }
+  @media (max-width:560px){ .gw-ready{padding:24px} }
+  .gw-ready h3{font-size:clamp(22px,3vw,28px); font-weight:800; margin-bottom:10px}
+  .gw-ready p{color:var(--muted); font-size:16.5px; margin-bottom:12px; max-width:44em}
+  .gw-ready p a{color:var(--blue); font-weight:700}
+  .gw-ready .gw-tagline{font-family:"Sora",sans-serif; font-weight:800; color:var(--ink); font-size:17px}
+  .gw-page-foot{margin-top:40px; padding-top:24px; border-top:1px solid var(--line); color:var(--muted-2); font-size:15px}
+  .gw-page-foot a{color:var(--blue); font-weight:700; text-decoration:none}
+  .gw-page-foot a:hover{text-decoration:underline}
+  .gw-page-foot .gw-home{display:inline-block; margin-top:14px}
+
   /* Who */
   .who-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
   @media (max-width:920px){ .who-grid{grid-template-columns:repeat(2,1fr)} }
@@ -2427,6 +2514,7 @@ try{
   <p class="masthead-tagline">Your Vision, Our Precision.</p>
   <div class="wrap nav-in">
     <nav class="nav-links" aria-label="Site">
+      <a href="/holiday-giveaway" data-gw-link>Holiday Giveaway</a>
       <a href="#showcase">Showcase</a>
       <a href="#reviews">Reviews</a>
       <a href="#services">Services</a>
@@ -2534,6 +2622,7 @@ try{
         <div class="hero-ctas">
           <a class="btn btn-call" data-snow-cap href="mailto:support@precisionwebconcepts.com"><span class="btn-lights" aria-hidden="true"></span>Email us to get started</a>
           <a class="btn btn-ghost" data-snow-cap href="#brief"><span class="btn-lights" aria-hidden="true"></span>Plan your website</a>
+          <a class="btn btn-ghost gw-hero-btn" data-snow-cap href="/holiday-giveaway" data-gw-link><span class="btn-lights" aria-hidden="true"></span>Holiday Giveaway</a>
         </div>
         <div class="hero-points">
           <span><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> New websites, done right</span>
@@ -2568,6 +2657,27 @@ try{
     </div>
   </div>
 
+
+  <!-- HOLIDAY GIVEAWAY TEASER -->
+  <section class="giveaway-teaser" id="giveaway-teaser" aria-labelledby="gwTeaserTitle">
+    <div class="wrap">
+      <div class="gw-teaser-card">
+        <p class="kicker">Holiday Giveaway</p>
+        <h2 id="gwTeaserTitle">One local business wins a free one-page website this holiday season</h2>
+        <p>Precision is giving one deserving local small business a professionally designed, custom one-page website &mdash; completely free. Enter your own business, or nominate a local business you believe deserves one. It&rsquo;s judged, not random, and sharing a story is optional.</p>
+        <div class="gw-not-included">
+          <h3>Not included &mdash; but available</h3>
+          <p>Domain registration, paid hosting, extra pages, e-commerce, booking systems, premium third-party services, and ongoing maintenance aren&rsquo;t included in the free prize &mdash; but the winner can still add any of them. They just cost extra. Ask Precision for a quote for any extras, with no obligation to buy. The free prize itself stays completely free; extras are paid add-ons only if the winner wants them.</p>
+        </div>
+        <p class="gw-dates-line">Entries close <strong>Sunday, December 27, 2026 at 11:59 p.m. Central</strong> &middot; Winner announced <strong>Tuesday, December 29, 2026</strong></p>
+        <div class="gw-teaser-ctas">
+          <a class="btn btn-call" data-snow-cap href="/holiday-giveaway" data-gw-link>Holiday Giveaway &mdash; Details &amp; Enter</a>
+          <a class="btn btn-ghost gw-hero-btn" data-snow-cap href="mailto:support@precisionwebconcepts.com?subject=Holiday%20Giveaway%20Entry%20%E2%80%94%20%5BBusiness%20Name%5D&body=Entry%20Type%3A%20%5BMy%20Business%20/%20Business%20Nomination%5D%0A%0AYour%20Name%3A%0A%0AYour%20Email%3A%0A%0ABusiness%20Name%3A%0A%0ABusiness%20Website%20%28if%20available%29%3A%0A%0ABusiness%20Location%3A%0A%0ABusiness%20Owner%20or%20Contact%20Name%20%28if%20nominating%29%3A%0A%0ABusiness%20Contact%20Information%20%28if%20available%29%3A%0A%0ATell%20Us%20About%20the%20Business%20%28optional%29%3A%0A%0AWhy%20Do%20You%20Think%20This%20Business%20Would%20Benefit%20From%20This%20Opportunity%3F%20%28optional%29%3A%0A">ENTER BY EMAIL</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SHOWCASE -->
   <section class="showcase" id="showcase">
     <div class="wrap">
@@ -2596,6 +2706,7 @@ try{
               <button type="button" data-q="services">What can you build?</button>
               <button type="button" data-q="care">What care plans do you offer?</button>
               <button type="button" data-q="start">How do I start?</button>
+              <button type="button" data-q="giveaway">How does the holiday giveaway work?</button>
             </div>
             <form class="chat-form" id="chatForm">
               <input id="chatInput" type="text" placeholder="Ask about services, pricing, or how to get started" autocomplete="off" aria-label="Ask the chat a question" />
@@ -4002,6 +4113,187 @@ try{
     </div>
   </section>
 
+
+  <!-- LEGAL: HOLIDAY GIVEAWAY OFFICIAL RULES -->
+  <section class="legal" id="giveaway-rules" hidden>
+    <div class="wrap">
+      <div class="legal-col">
+        <h2>Holiday Website Giveaway &mdash; Official Rules</h2>
+        <p class="legal-updated">Precision Web Concepts<br>Giveaway period: December 21&ndash;27, 2026</p>
+        <div class="legal-note"><strong>Summary:</strong> One local small business will be selected &mdash; by judging, not by random drawing &mdash; to receive one free custom one-page static website. Entry is by email only, no purchase is necessary, and sharing a story or reason is optional. Full details are below.</div>
+        <nav class="legal-contents" aria-label="Contents">
+          <p>Contents &mdash; 10 sections</p>
+          <ol>
+            <li><a href="#gr1">Sponsor</a></li>
+            <li><a href="#gr2">Giveaway Period &amp; Key Dates</a></li>
+            <li><a href="#gr3">Eligibility</a></li>
+            <li><a href="#gr4">How to Enter</a></li>
+            <li><a href="#gr5">Judged Selection</a></li>
+            <li><a href="#gr6">The Prize</a></li>
+            <li><a href="#gr7">What Is Not Included</a></li>
+            <li><a href="#gr8">Nominations &amp; Acceptance</a></li>
+            <li><a href="#gr9">Notification</a></li>
+            <li><a href="#gr10">Privacy &amp; General</a></li>
+          </ol>
+        </nav>
+        <h3 id="gr1">1. Sponsor</h3>
+        <p>This giveaway is sponsored and administered by Precision Web Concepts (&ldquo;Precision&rdquo;). Questions may be sent to <a href="mailto:support@precisionwebconcepts.com">support@precisionwebconcepts.com</a>.</p>
+        <h3 id="gr2">2. Giveaway Period &amp; Key Dates</h3>
+        <ul>
+          <li>Entries open: Monday, December 21, 2026.</li>
+          <li>Entries close: Sunday, December 27, 2026 at 11:59 p.m. Central Time. Entries received after the closing time will not be considered.</li>
+          <li>Winner announced: Tuesday, December 29, 2026, after the selected business has confirmed acceptance (see Section 8).</li>
+          <li>The prize website will be built in January 2027.</li>
+        </ul>
+        <h3 id="gr3">3. Eligibility</h3>
+        <p>The giveaway is open to local small businesses. A business may be entered by its owner, or nominated by another person who believes the business deserves a website. No purchase is necessary to enter or to win, and entering does not require buying any Precision service.</p>
+        <h3 id="gr4">4. How to Enter</h3>
+        <p>Entries are submitted by email only &mdash; there is no web entry form. Use the ENTER BY EMAIL button on the <a href="/holiday-giveaway" data-gw-link>Holiday Giveaway page</a>, or send an email to <a href="mailto:support@precisionwebconcepts.com">support@precisionwebconcepts.com</a> with the subject &ldquo;Holiday Giveaway Entry &mdash; [Business Name]&rdquo;.</p>
+        <p>Required information: business name, the entrant&rsquo;s name, the entrant&rsquo;s contact email, and what the business does. Optional information &mdash; including a business website, location, phone, and any story or explanation of why the business would benefit &mdash; may help the entry but is not required. An entry without a story or reason is still a valid entry and will be considered.</p>
+        <p>For a nomination, include the nominated business&rsquo;s name and what it does, your own name and contact email, and the business&rsquo;s owner or contact information if you have it.</p>
+        <h3 id="gr5">5. Judged Selection</h3>
+        <p>This is a judged giveaway, not a random drawing and not a sweepstakes based on chance. Precision will personally review the valid entries and select one business based on the overall opportunity to make a meaningful difference, which may include the business&rsquo;s circumstances and need, its current online presence, the potential benefit and impact of having a website, and the completeness of the entry, including any story or explanation provided.</p>
+        <p>There are no points to earn and no minimum-length story. A winner will be selected from the valid entries received even if no entry includes a story or reason. Precision&rsquo;s selection decision is final.</p>
+        <h3 id="gr6">6. The Prize</h3>
+        <p>One (1) winner will receive one professionally designed, custom one-page static website (Precision&rsquo;s $500 one-page Basic package), including: a professional, modern design tailored to the business; a mobile-friendly and responsive layout; a business introduction and overview; a products or services section; business contact information; clickable phone and email links; social media links, where applicable; basic on-page SEO setup; and two rounds of reasonable revisions.</p>
+        <p>The selected business must work with Precision to provide the information and materials needed to build the website.</p>
+        <h3 id="gr7">7. What Is Not Included</h3>
+        <p>The prize does not include domain registration, paid hosting, premium third-party services, additional pages, e-commerce, booking systems, or ongoing maintenance. Nothing on this page promises those services as part of the giveaway. Anything not included can still be added as a paid extra: the winner may ask Precision for a quote for any of those extras, with no obligation to buy them. The free prize itself remains free; extras are paid add-ons only if the winner chooses them.</p>
+        <h3 id="gr8">8. Nominations &amp; Acceptance</h3>
+        <p>Nominated businesses are not contacted up front. If a nominated business is selected, Precision will contact that business&rsquo;s owner privately first to confirm they are interested and willing to accept the website. The winner will only be announced publicly after the selected business has accepted.</p>
+        <p>If the selected business declines, or does not reply within five (5) days of being contacted, Precision will select another business and repeat the same private confirmation process. The giveaway does not end with no winner solely because a selected business declines.</p>
+        <h3 id="gr9">9. Notification</h3>
+        <p>Precision will contact entrants and the selected business by email at the address provided in the entry. Entrants should watch their email &mdash; including spam and junk folders &mdash; for a response from support@precisionwebconcepts.com, in case there are questions about an entry or a winner notification.</p>
+        <h3 id="gr10">10. Privacy &amp; General</h3>
+        <p>Information submitted in an entry will be used to administer this giveaway and to contact entrants about it, as described in our <a href="#privacy" data-legal-link="privacy">Privacy Policy</a>. Precision may change or cancel the giveaway if circumstances beyond its reasonable control make that necessary. By entering, entrants agree to these Official Rules.</p>
+        <a class="legal-back" href="#top" data-legal-close>&larr; Back to the site</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- HOLIDAY GIVEAWAY PAGE (/holiday-giveaway) -->
+  <section class="gw-page" id="holiday-giveaway" hidden aria-labelledby="gwTitle">
+    <div class="wrap">
+      <div class="gw-topbar">
+        <a href="/" data-gw-home>&larr; Back to the Precision homepage</a>
+        <a href="#giveaway-rules" data-legal-link="giveaway-rules">Official Giveaway Rules</a>
+      </div>
+      <p class="kicker">Holiday Giveaway &middot; Entries close December 27, 2026</p>
+      <h2 id="gwTitle">Precision Web Concepts Holiday Website Giveaway</h2>
+      <p class="gw-sub">Give a local small business a fresh start this holiday season</p>
+      <p class="gw-lede">This holiday season, Precision Web Concepts wants to do something meaningful for our local business community. We&rsquo;re giving ONE deserving small business a professionally designed, custom one-page website &mdash; completely free.</p>
+      <p class="gw-lede">We understand that running a small business isn&rsquo;t easy. Between operating costs, daily responsibilities, and everything else that comes with keeping a business running, getting a professional website can sometimes fall to the bottom of the priority list. We want to help one local business take that next step and establish a stronger online presence without having to worry about the cost of getting started.</p>
+      <p class="gw-prize-strip">One business &middot; One website &middot; 100% FREE &mdash; our $500 one-page Basic package</p>
+
+      <div class="gw-countdown" aria-live="off">
+        <p class="gw-countdown-label" id="gwCountdownLabel">Entries close in</p>
+        <div class="gw-countdown-grid" id="gwCountdownGrid">
+          <div class="gw-count"><b id="gwDays">&ndash;</b><span>Days</span></div>
+          <div class="gw-count"><b id="gwHours">&ndash;</b><span>Hours</span></div>
+          <div class="gw-count"><b id="gwMinutes">&ndash;</b><span>Minutes</span></div>
+          <div class="gw-count"><b id="gwSeconds">&ndash;</b><span>Seconds</span></div>
+        </div>
+        <p class="gw-countdown-done" id="gwCountdownDone" hidden>Entries are now closed &mdash; the winner will be announced Tuesday, December 29, 2026.</p>
+      </div>
+      <p class="gw-lede">Entries are open now &mdash; and close <strong>Sunday, December 27, 2026 at 11:59 p.m. Central Time</strong>.</p>
+
+      <div class="gw-date-cards">
+        <div class="gw-date-card">
+          <h3>Entries Open</h3>
+          <p class="gw-date">Now open</p>
+          <p class="gw-day">Enter by email today</p>
+        </div>
+        <div class="gw-date-card">
+          <h3>Entries Close</h3>
+          <p class="gw-date">December 27, 2026</p>
+          <p class="gw-day">Sunday &middot; 11:59 p.m. CT</p>
+        </div>
+        <div class="gw-date-card">
+          <h3>Winner Announced</h3>
+          <p class="gw-date">December 29, 2026</p>
+          <p class="gw-day">Tuesday</p>
+        </div>
+      </div>
+
+      <a class="btn btn-call" data-snow-cap href="mailto:support@precisionwebconcepts.com?subject=Holiday%20Giveaway%20Entry%20%E2%80%94%20%5BBusiness%20Name%5D&body=Entry%20Type%3A%20%5BMy%20Business%20/%20Business%20Nomination%5D%0A%0AYour%20Name%3A%0A%0AYour%20Email%3A%0A%0ABusiness%20Name%3A%0A%0ABusiness%20Website%20%28if%20available%29%3A%0A%0ABusiness%20Location%3A%0A%0ABusiness%20Owner%20or%20Contact%20Name%20%28if%20nominating%29%3A%0A%0ABusiness%20Contact%20Information%20%28if%20available%29%3A%0A%0ATell%20Us%20About%20the%20Business%20%28optional%29%3A%0A%0AWhy%20Do%20You%20Think%20This%20Business%20Would%20Benefit%20From%20This%20Opportunity%3F%20%28optional%29%3A%0A">ENTER BY EMAIL</a>
+      <p class="gw-enter-note">Tap the button and your email app opens with the entry already started &mdash; address, subject, and fields filled in. Just complete it and press send. No form, no account. See the <a href="#giveaway-rules" data-legal-link="giveaway-rules">Official Giveaway Rules</a> and our <a href="#privacy" data-legal-link="privacy">Privacy Policy</a>.</p>
+
+      <div class="gw-section">
+        <h3>What the winner receives</h3>
+        <p>One professionally designed, custom one-page static website that includes:</p>
+        <ul class="gw-list">
+          <li>A professional, modern design tailored to the business</li>
+          <li>Mobile-friendly and responsive layout</li>
+          <li>Business introduction and overview</li>
+          <li>Products or services section</li>
+          <li>Business contact information</li>
+          <li>Clickable phone and email links</li>
+          <li>Social media links, where applicable</li>
+          <li>Basic on-page SEO setup</li>
+          <li>Two rounds of reasonable revisions</li>
+        </ul>
+        <p>The goal is to give the winning business a professional online presence that customers can visit, learn about, and use to get in touch. The website will be built in January 2027.</p>
+        <div class="gw-not-included">
+          <h3>Not included in the giveaway</h3>
+          <p>Domain registration, paid hosting, premium third-party services, additional pages, e-commerce, booking systems, and ongoing maintenance are not included. That doesn&rsquo;t mean you can&rsquo;t have them &mdash; anything not included can still be added, it just costs extra. The winner can ask Precision for a quote for any of those extras, with no obligation to buy them. The free prize itself stays completely free; extras are paid add-ons only if the winner wants them.</p>
+        </div>
+      </div>
+
+      <div class="gw-section">
+        <h3>Who can enter?</h3>
+        <p>We welcome small business owners who believe a professional website could help their business, as well as people who know a local business that deserves the opportunity. You can enter in either of two ways:</p>
+        <p><strong>1. Enter your own business.</strong> If you own a small business that could benefit from a professional website, tell us a little about your business and why this opportunity would help.</p>
+        <p><strong>2. Nominate a business.</strong> Know a local business owner who works hard, serves their community, or could really benefit from having a website? Nominate them &mdash; tell us who they are and why you think they deserve this opportunity.</p>
+        <p>If a nominated business is selected, we&rsquo;ll contact the business owner privately to make sure they&rsquo;re interested and willing to accept the website before announcing the winner. If they decline, we&rsquo;ll select another business.</p>
+      </div>
+
+      <div class="gw-section">
+        <h3>How to enter</h3>
+        <p>Entering is simple. No complicated forms or lengthy applications.</p>
+        <div class="gw-steps">
+          <div class="gw-step"><div class="num">1</div><h4>Tap ENTER BY EMAIL</h4><p>Your email app will open with our entry address, subject line, and suggested information already filled in.</p></div>
+          <div class="gw-step"><div class="num">2</div><h4>Fill in the blanks</h4><p>Business name, your name, your email, and what the business does &mdash; that&rsquo;s all that&rsquo;s required.</p></div>
+          <div class="gw-step"><div class="num">3</div><h4>Add a story if you&rsquo;d like &mdash; it&rsquo;s optional</h4><p>Sharing why you believe the business deserves this opportunity is encouraged and may help your entry, but it is completely optional. Every valid entry will be considered.</p></div>
+          <div class="gw-step"><div class="num">4</div><h4>Press send, then watch your email</h4><p>Entries go to support@precisionwebconcepts.com. Check your spam and junk folders so you don&rsquo;t miss a reply.</p></div>
+        </div>
+      </div>
+
+      <div class="gw-section">
+        <h3>How will the winner be chosen?</h3>
+        <p><strong>This is a judged giveaway, not a random drawing.</strong></p>
+        <p>We&rsquo;ll personally review the entries and select one business based on the overall opportunity to make a meaningful difference. We may consider the business&rsquo;s circumstances, its current online presence, its potential benefit from having a website, and any story or explanation provided.</p>
+        <p>There are no points to earn, no strict application requirements, and no minimum-length stories. We want to give businesses a genuine opportunity &mdash; whether they write us a detailed explanation or simply tell us they&rsquo;re interested. Someone will be selected even if no entry includes a reason.</p>
+      </div>
+
+      <div class="gw-section">
+        <h3>A few important reminders</h3>
+        <ul class="gw-reminders">
+          <li>You may enter your own business or nominate another business.</li>
+          <li>Providing a story or reason is optional &mdash; it can help, but it is never required.</li>
+          <li>Nominations are subject to the nominated business accepting the prize before any announcement.</li>
+          <li>Watch your email for a response from Precision Web Concepts &mdash; including your spam and junk folders.</li>
+          <li>The selected business must work with Precision Web Concepts to provide the information and materials needed to build the website.</li>
+          <li>No purchase is necessary to enter.</li>
+        </ul>
+      </div>
+
+      <div class="gw-ready">
+        <h3>Ready to enter?</h3>
+        <p>Have a business of your own that could use a website? Or know someone who deserves a little extra help this holiday season? We&rsquo;d love to hear about them.</p>
+        <p class="gw-tagline">One business. One website. One opportunity to make a difference.</p>
+        <a class="btn btn-call" data-snow-cap href="mailto:support@precisionwebconcepts.com?subject=Holiday%20Giveaway%20Entry%20%E2%80%94%20%5BBusiness%20Name%5D&body=Entry%20Type%3A%20%5BMy%20Business%20/%20Business%20Nomination%5D%0A%0AYour%20Name%3A%0A%0AYour%20Email%3A%0A%0ABusiness%20Name%3A%0A%0ABusiness%20Website%20%28if%20available%29%3A%0A%0ABusiness%20Location%3A%0A%0ABusiness%20Owner%20or%20Contact%20Name%20%28if%20nominating%29%3A%0A%0ABusiness%20Contact%20Information%20%28if%20available%29%3A%0A%0ATell%20Us%20About%20the%20Business%20%28optional%29%3A%0A%0AWhy%20Do%20You%20Think%20This%20Business%20Would%20Benefit%20From%20This%20Opportunity%3F%20%28optional%29%3A%0A">ENTER BY EMAIL</a>
+        <p style="margin-top:16px">Questions? Contact us at <a href="mailto:support@precisionwebconcepts.com">support@precisionwebconcepts.com</a>.</p>
+      </div>
+
+      <div class="gw-page-foot">
+        <p>Precision Web Concepts &mdash; Professional websites and digital solutions for small businesses.</p>
+        <p style="margin-top:8px"><a href="#giveaway-rules" data-legal-link="giveaway-rules">Official Giveaway Rules</a> &middot; <a href="#privacy" data-legal-link="privacy">Privacy Policy</a></p>
+        <a class="gw-home" href="/" data-gw-home>&larr; Back to the Precision homepage</a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer data-snow-drift>
@@ -4021,6 +4313,7 @@ try{
         <a href="#disclaimer" data-legal-link="disclaimer">Disclaimer &amp; Limitation of Liability</a>
         <a href="#copyright" data-legal-link="copyright">Copyright &amp; IP Notice</a>
         <a href="#contact-legal" data-legal-link="contact-legal">Contact &amp; Legal Notice</a>
+        <a href="#giveaway-rules" data-legal-link="giveaway-rules">Holiday Giveaway Rules</a>
         <button type="button" data-cookie-settings>Cookie Settings</button>
       </nav>
     </div>
@@ -4124,10 +4417,13 @@ try{
 <script>
 /* Legal pages: footer links open one legal section at a time */
 (function(){
-  var legalIds = ['terms', 'privacy', 'disclaimer', 'cookies', 'accessibility', 'copyright', 'contact-legal'];
+  var legalIds = ['terms', 'privacy', 'disclaimer', 'cookies', 'accessibility', 'copyright', 'contact-legal', 'giveaway-rules'];
   function showLegal(id){
     var mn = document.querySelector('main');
     if(mn) mn.hidden = false;
+    document.body.classList.remove('gw-open');
+    var gwPage = document.getElementById('holiday-giveaway');
+    if(gwPage) gwPage.hidden = true;
     legalIds.forEach(function(x){
       var el = document.getElementById(x);
       if(el) el.hidden = (x !== id);
@@ -4893,6 +5189,7 @@ try{
   }
   function botAnswer(q){
     var s = (q||'').toLowerCase();
+    if(s==='giveaway' || s.indexOf('giveaway')>-1 || s.indexOf('free website')>-1 || s.indexOf('win a')>-1) return 'Our Holiday Giveaway is open now: one local small business wins a free one-page website (our $500 Basic package), judged by Precision — not a random drawing. Enter your own business or nominate one by email to support@precisionwebconcepts.com; a story is optional and extras beyond the free prize cost extra only if the winner wants them. Entries close Sunday, December 27, 2026 at 11:59 p.m. Central, and the winner is announced Tuesday, December 29, 2026. Tap Holiday Giveaway at the top of this page for details and the ENTER BY EMAIL button, and watch your spam/junk folder for our reply.';
     if(s==='care' || s.indexOf('care plan')>-1 || s.indexOf('presence')>-1 || s.indexOf('maintenance')>-1 || s.indexOf('google profile')>-1 || s.indexOf('google listing')>-1 || s.indexOf('google business')>-1 || s.indexOf('upkeep')>-1 || s.indexOf('per month')>-1 || s.indexOf('monthly')>-1) return 'Three care plans, all month-to-month with no long contract — cancel anytime. Basic Care is $29/month: site hosting checks, small text and photo swaps, and a monthly uptime and health check. Presence Care is $69/month: everything in Basic, plus your Google Business Profile kept current (hours, photos, services, website link, one Google post a month), review replies drafted for your approval before posting, up to 30 minutes of site updates a month (unused minutes do not roll over), one monthly report, and a health check. Complete Care is $99/month: everything in Presence Care, up to 90 minutes in total, and priority turnaround. Plain terms: no guaranteed rankings, calls, or sales; new pages, redesigns, and new features are quoted separately; work past your included minutes is $50/hour only with your OK first; and you keep ownership of your Google profile and website — we are added as manager, never owner. Email support@precisionwebconcepts.com to pick a plan.';
     if(s.indexOf('cost')>-1 || s.indexOf('price')>-1 || s.indexOf('much')>-1 || s==='cost') return 'Custom websites start as low as $500. From there, the price depends on what you want — pages, features, and content — and every project is quoted up front before work begins, with half of the quote required up front to start. For your own quote, fill out the brief form below or email support@precisionwebconcepts.com.';
     if(s.indexOf('service')>-1 || s.indexOf('build')>-1 || s==='services') return 'Precision builds brand-new websites for small businesses and entrepreneurs. Add-ons include branding & logo creation, AI chat support, testimonials sections, and legal documents — plus more on request.';
@@ -5712,6 +6009,91 @@ try{
     document.addEventListener('DOMContentLoaded', function () { applyCaps(); applyDrifts(); });
   else { applyCaps(); applyDrifts(); }
   window.addEventListener('load', function () { applyCaps(); applyDrifts(); });
+})();
+</script>
+
+<script>
+/* Holiday Giveaway router + countdown.
+   On precisionwebconcepts.com the giveaway lives at the real path
+   /holiday-giveaway (links navigate there and this script opens the
+   giveaway view on load). On preview/other hosts the same links open
+   the giveaway in place instead, so it never 404s. */
+(function(){
+  var page = document.getElementById('holiday-giveaway');
+  if(!page) return;
+  var homeTitle = document.title;
+  var gwTitle = 'Holiday Website Giveaway \u2014 Precision Web Concepts';
+  function isLiveHost(){
+    var h = (location.hostname || '').toLowerCase();
+    return h === 'precisionwebconcepts.com' || h === 'www.precisionwebconcepts.com';
+  }
+  function onGiveawayPath(){
+    return /^\/holiday-giveaway\/?$/.test(location.pathname || '');
+  }
+  function showGiveaway(push){
+    document.body.classList.add('gw-open');
+    page.hidden = false;
+    document.title = gwTitle;
+    window.scrollTo(0, 0);
+    var h = document.getElementById('gwTitle');
+    if(h){ h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+    if(push && history.pushState){
+      try{ history.pushState({ gw: true }, '', isLiveHost() ? '/holiday-giveaway' : '#holiday-giveaway'); }catch(e){}
+    }
+  }
+  function showHome(push){
+    document.body.classList.remove('gw-open');
+    page.hidden = true;
+    document.title = homeTitle;
+    window.scrollTo(0, 0);
+    if(push && history.pushState){
+      try{ history.pushState({ gw: false }, '', isLiveHost() ? '/' : location.pathname + location.search); }catch(e){}
+    }
+  }
+  document.querySelectorAll('[data-gw-link]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      if(isLiveHost() && !onGiveawayPath()) return; /* real navigation to /holiday-giveaway */
+      e.preventDefault();
+      showGiveaway(true);
+    });
+  });
+  document.querySelectorAll('[data-gw-home]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      if(isLiveHost() && !onGiveawayPath()) return;
+      e.preventDefault();
+      showHome(true);
+    });
+  });
+  window.addEventListener('popstate', function(){
+    if(onGiveawayPath() || location.hash === '#holiday-giveaway') showGiveaway(false);
+    else if(document.body.classList.contains('gw-open')) showHome(false);
+  });
+  if(onGiveawayPath() || location.hash === '#holiday-giveaway') showGiveaway(false);
+
+  /* Countdown to entries closing: Sunday, Dec 27, 2026, 11:59 p.m. Central
+     (CST, UTC-6) = Dec 28, 2026, 05:59 UTC. */
+  var closeAt = Date.UTC(2026, 11, 28, 5, 59, 0);
+  var dEl = document.getElementById('gwDays'), hEl = document.getElementById('gwHours'),
+      mEl = document.getElementById('gwMinutes'), sEl = document.getElementById('gwSeconds'),
+      grid = document.getElementById('gwCountdownGrid'), done = document.getElementById('gwCountdownDone'),
+      label = document.getElementById('gwCountdownLabel');
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function tick(){
+    var diff = closeAt - Date.now();
+    if(diff <= 0){
+      if(grid) grid.hidden = true;
+      if(label) label.hidden = true;
+      if(done) done.hidden = false;
+      return;
+    }
+    var sec = Math.floor(diff / 1000);
+    if(dEl) dEl.textContent = Math.floor(sec / 86400);
+    if(hEl) hEl.textContent = pad(Math.floor(sec % 86400 / 3600));
+    if(mEl) mEl.textContent = pad(Math.floor(sec % 3600 / 60));
+    if(sEl) sEl.textContent = pad(sec % 60);
+    setTimeout(tick, 1000);
+  }
+  tick();
 })();
 </script>
 </body>
