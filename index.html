@@ -64,7 +64,7 @@ try{
 <title>Precision Web Concepts — New Websites for Small Businesses</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet" />
 <style>
   :root{
     --bg:#020202;
@@ -2325,6 +2325,24 @@ try{
     background:rgba(232,201,122,.05);
   }
   .holiday-greeting svg{width:12px; height:12px; flex:none; stroke:rgba(232,201,122,.75)}
+  /* Merry Christmas script greeting (added Dec 23, 2026) */
+  .merry-christmas{
+    font-family:"Great Vibes",cursive; font-weight:400;
+    font-size:clamp(54px,9vw,96px); line-height:1.08;
+    margin:0 0 12px; padding:6px .14em 2px 0;
+    background:linear-gradient(92deg,#f6d98a 0%,#e8c97a 20%,#ff4fd8 50%,#a855f7 74%,#22d3ee 100%);
+    -webkit-background-clip:text; background-clip:text;
+    -webkit-text-fill-color:transparent; color:transparent;
+    filter:drop-shadow(0 0 14px rgba(255,79,216,.35)) drop-shadow(0 2px 24px rgba(168,85,247,.30));
+  }
+  .merry-christmas .mc-sparkle{
+    font-family:"Sora",sans-serif; font-size:.30em; vertical-align:.55em;
+    -webkit-text-fill-color:#f6d98a; color:#f6d98a;
+    animation:mcTwinkle 2.6s ease-in-out infinite;
+  }
+  .merry-christmas .mc-sparkle:last-child{animation-delay:1.3s}
+  @keyframes mcTwinkle{0%,100%{opacity:.45}50%{opacity:1}}
+  @media (prefers-reduced-motion: reduce){.merry-christmas .mc-sparkle{animation:none}}
   /* a single hairline frost line along the very bottom of the page */
   footer{position:relative}
   footer::after{
@@ -2614,6 +2632,7 @@ try{
     <div class="wrap hero-in">
       <div>
         <p class="holiday-greeting"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/><g transform="rotate(60 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><g transform="rotate(120 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><g transform="rotate(180 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><g transform="rotate(240 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><g transform="rotate(300 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><circle cx="12" cy="12" r="1.15" fill="none"/></svg> Happy Holidays from Precision <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/><g transform="rotate(60 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><g transform="rotate(120 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><g transform="rotate(180 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><g transform="rotate(240 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><g transform="rotate(300 12 12)"><path d="M12 12V3M12 7.6L9.7 5.7M12 7.6L14.3 5.7M12 9.9L10.5 8.5M12 9.9L13.5 8.5"/></g><circle cx="12" cy="12" r="1.15" fill="none"/></svg></p>
+        <p class="merry-christmas"><span class="mc-sparkle" aria-hidden="true">&#10022;</span> Merry Christmas <span class="mc-sparkle" aria-hidden="true">&#10022;</span></p>
         <p class="hero-lede">It isn't fair. Big companies can dump tons of money into digital marketing and websites, while the little guy has to fight just to get a foothold — often without the income to do it. That's why we're here.</p>
         <span class="tagline"><i></i> Your Vision / Our Precision</span>
         <h1><span class="hat-on-w" aria-hidden="true"><svg viewBox="0 0 64 44" fill="none" aria-hidden="true"><path d="M8 34 Q10 10 34 6 Q54 4 58 20 Q60 30 50 32 Q30 26 8 34Z" fill="#c22744"/><path d="M6 34 Q32 25 58 33 L58 40 Q32 32 6 40Z" fill="#fff"/><circle cx="57" cy="36" r="6.5" fill="#fff"/></svg></span>Websites built to <em>grow</em> your <span class="v">business</span><span class="snow-on-letters" aria-hidden="true">Websites built to grow your business</span></h1>
