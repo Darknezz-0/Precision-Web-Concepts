@@ -2336,6 +2336,28 @@ try{
   /* ===== end NY2027 THEME CSS ===== */
 
 </style>
+<style>
+/* Phone visitors reach pricing sooner: on small screens only, pricing and
+   care plans move directly after the hero. Desktop order, prices, and all
+   wording are unchanged. */
+@media (max-width:760px){
+  main#top{display:flex;flex-direction:column}
+  main#top>*{order:20}
+  main#top>.look-bar{order:0}
+  main#top>.hero{order:1}
+  main#top>#pricing{order:2}
+  main#top>#care-plans{order:3}
+  main#top>#showcase{order:4}
+  main#top>#brief{order:5}
+  main#top>#reviews{order:6}
+  main#top>#services{order:7}
+  main#top>#included{order:8}
+  main#top>#who{order:9}
+  main#top>#process{order:10}
+  main#top>#faq{order:11}
+  main#top>#contact{order:12}
+}
+</style>
 </head>
 <body>
 
